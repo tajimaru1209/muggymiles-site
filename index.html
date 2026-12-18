@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muggy Miles – Heat-Adjusted Running Pace App | Support &amp; Privacy</title>
+<meta name="description" content="Muggy Miles is a heat-adjusted pace app for runners. See how much the heat and dew point are slowing you today, find the best hour to run, and convert your summer runs into the pace they equal on a cool day." />
+<meta name="theme-color" content="#c9532a" />
+<link rel="icon" href="icon.png" />
+<link rel="stylesheet" href="style.css" />
+<link rel="canonical" href="https://tajimaru1209.github.io/muggymiles-site/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Muggy Miles","operatingSystem":"iOS","applicationCategory":"SportsApplication","description":"Heat-adjusted running pace: today's pace adjusted for temperature and dew point, the best hour to run in the next 24 hours, race finish times for any hour in the next 10 days, and your past runs converted to their cool-day equivalent pace.","offers":{"@type":"Offer","price":"1.99","priceCurrency":"USD"},"author":{"@type":"Person","name":"Hiroaki Tajima"},"url":"https://tajimaru1209.github.io/muggymiles-site/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much should I slow down running in heat and humidity?","acceptedAnswer":{"@type":"Answer","text":"A common runner's rule adds the air temperature and dew point in °F. Under 100 there is little effect; around 120 expect about 1% slower, 140 about 3%, 160 about 6% and 180 about 10%. Muggy Miles does this math for your own pace, for right now and every hour of the next 10 days."}},
+{"@type":"Question","name":"Is there an app that adjusts my past runs for heat?","acceptedAnswer":{"@type":"Answer","text":"Muggy Miles looks up the temperature and dew point for the hour of each run you add or import as a GPX file, and shows the pace that run equals on a cool day, plus the total time the heat took over the season."}},
+{"@type":"Question","name":"Why is dew point better than humidity for runners?","acceptedAnswer":{"@type":"Answer","text":"Relative humidity changes with temperature through the day, while dew point measures how much moisture is actually in the air. The higher the dew point, the less your sweat can evaporate and cool you."}},
+{"@type":"Question","name":"Does Muggy Miles need Apple Health or an account?","acceptedAnswer":{"@type":"Answer","text":"No. You enter runs yourself or import GPX files. There is no account, and your runs stay on your iPhone."}}
+]}
+</script>
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <h1>Muggy Miles</h1>
+  <p class="sub">You're not getting slower. It's muggy.</p>
+  <div class="hero">
+    <img src="icon.png" alt="Muggy Miles app icon" />
+    <p class="lead">Heat-adjusted pace for runners: what to run today, the best hour to go, and what your summer runs were really worth.</p>
+  </div>
+  <div class="badges"><span>No account</span><span>No ads</span><span>No data collected</span></div>
+  <p class="jump"><a href="#contact">Contact</a> · <a href="#faq">FAQ</a> · <a href="#privacy">Privacy Policy</a> · <a href="#ja">日本語</a></p>
+</div></div>
+<div class="wrap">
+  <h2>What it does</h2>
+  <hr />
+  <div class="card"><strong>Today's pace.</strong> Set your easy pace for a cool morning. Muggy Miles reads the temperature and dew point where you are and shows the pace that matches the same effort right now.</div>
+  <div class="card"><strong>The best hour.</strong> A 24-hour strip shows how many seconds the heat adds each hour and stars the most comfortable one.</div>
+  <div class="card"><strong>Race day.</strong> Pick a 5K, 10K, half or marathon goal and see the adjusted finish time for any start hour in the next 10 days.</div>
+  <div class="card"><strong>Your summer, re-scored.</strong> Add runs or import GPX files. For each one, Muggy Miles finds the weather for that hour and converts your pace into its cool-day equivalent.
+    <div class="pace" style="margin-top:10px"><span class="was">9:31 /mi</span><span class="now">8:52 /mi</span></div>
+    <span style="color:var(--muted);font-size:14px">Example: 6.2 mi at 6 PM, 93° air, 74° dew point</span>
+  </div>
+
+  <h2>The muggy index</h2>
+  <hr />
+  <p>Add the air temperature and the dew point in °F. That sum is the index runners and coaches have used for years.</p>
+  <table>
+    <tr><th>Index</th><th>Feels</th><th>Pace cost</th></tr>
+    <tr><td>≤ 100</td><td><span class="dot" style="background:#5c9ea3"></span>Fresh</td><td>none</td></tr>
+    <tr><td>101–120</td><td><span class="dot" style="background:#9eb378"></span>Warm</td><td>up to 1%</td></tr>
+    <tr><td>121–140</td><td><span class="dot" style="background:#e8b34a"></span>Sticky</td><td>1–3%</td></tr>
+    <tr><td>141–160</td><td><span class="dot" style="background:#e88538"></span>Muggy</td><td>3–6%</td></tr>
+    <tr><td>161–180</td><td><span class="dot" style="background:#d4522e"></span>Soupy</td><td>6–10%</td></tr>
+    <tr><td>180+</td><td><span class="dot" style="background:#9e2e33"></span>Swamp</td><td>10%+ · easy effort day</td></tr>
+  </table>
+  <p style="font-size:14px;color:var(--muted)">A rule of thumb, not a measurement of you. Sun, wind, hills and how used to the heat you are all play a part.</p>
+
+  <h2 id="contact">Contact</h2>
+  <hr />
+  <p>Questions, bugs or ideas? Email <a href="mailto:tajimaru1209@gmail.com?subject=Muggy%20Miles%20Support">tajimaru1209@gmail.com</a>. We usually reply within a few days.</p>
+
+  <h2 id="faq">FAQ</h2>
+  <hr />
+  <div class="faq">
+    <p><strong>Where do I get a GPX file?</strong><br />Most running apps and watch websites can export a run as GPX from the activity's menu (often under "Export" or "Download GPX"). Save it to Files, then tap + › Import GPX files in Muggy Miles. You can pick several at once.</p>
+    <p><strong>Does it connect to Apple Health, Strava or my watch?</strong><br />No. Muggy Miles works from what you type in or import, so it needs no account and no health access.</p>
+    <p><strong>How far back can it look up weather?</strong><br />Runs from August 2021 onward. Older runs are saved but can't be converted.</p>
+    <p><strong>Why don't you use humidity?</strong><br />Relative humidity swings with temperature through the day. Dew point measures the moisture actually in the air, which is what stops sweat from cooling you.</p>
+    <p><strong>Is the adjusted pace exact?</strong><br />No. It's an estimate from a widely used rule of thumb. Use it as a guide, run by effort and listen to your body.</p>
+    <p><strong>Where is my data saved?</strong><br />Only on your iPhone. Deleting the app deletes your runs.</p>
+  </div>
+
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <hr />
+    <p class="updated">Last updated: December 18, 2026</p>
+    <p>Muggy Miles does not collect, store on any server, or share any personal data.</p>
+    <h3>Location</h3>
+    <p>Your location is used, while the app is open, to look up the weather where you are, and to set where a run took place if you choose "Current location". It is not stored by us or sent to us.</p>
+    <h3>Weather</h3>
+    <p>Weather is provided by Apple's weather service. To get it, the app sends Apple the coordinates and time it needs; Apple's privacy policy applies to those requests.</p>
+    <h3>Runs</h3>
+    <p>Runs you enter or import (date, time, distance, duration, place) are saved on your iPhone only.</p>
+    <h3>Analytics and advertising</h3>
+    <p>There are no ads, no analytics and no tracking.</p>
+    <h3>Children</h3>
+    <p>Muggy Miles does not collect any information from anyone, including children.</p>
+    <h3>Changes</h3>
+    <p>If this policy changes, the new version will be posted on this page.</p>
+    <h3>Contact</h3>
+    <p><a href="mailto:tajimaru1209@gmail.com?subject=Muggy%20Miles%20Privacy">tajimaru1209@gmail.com</a></p>
+  </section>
+
+  <section id="ja" class="ja" lang="ja">
+    <h2>Muggy Miles（マギー・マイルズ）</h2>
+    <p>暑さと露点で遅くなる分を補正する、ランナー向けのペースアプリです。涼しい日のペースを入れておくと、いまの気温と露点で同じ強度になるペースを表示します。24時間の中でいちばん走りやすい時間、10日先までのレースの補正タイムも出せます。走った記録（手入力かGPXファイル）を入れると、その時間の天気を調べて「涼しい日ならこのペース」に換算します。</p>
+    <h3>お問い合わせ</h3>
+    <p><a href="mailto:tajimaru1209@gmail.com?subject=Muggy%20Miles">tajimaru1209@gmail.com</a></p>
+    <h3>プライバシーポリシー</h3>
+    <p>個人データを収集・送信・共有しません。位置情報はアプリを開いている間、その場所の天気を調べるためだけに使います。天気はAppleの天気サービスから取得し、そのために座標と時刻をAppleに送ります。走った記録はiPhoneの中にだけ保存します。広告・解析・トラッキングはありません。</p>
+  </section>
+
+  <footer>Muggy Miles is an independent app. Pace estimates are a general guide and not medical advice.</footer>
+</div>
+<p class="more"><a href="https://tajimaru1209.github.io/">More apps by this developer</a></p>
+</body>
+</html>
